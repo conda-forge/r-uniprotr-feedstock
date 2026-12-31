@@ -3,7 +3,7 @@
 
 package:
   name: r-uniprotr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: adf26a8c758482c7e2dd9f021d7b72d7d52ee31fda41c740de40bbaa3608d331
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
